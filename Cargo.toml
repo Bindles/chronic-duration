@@ -1,0 +1,16 @@
+[package]
+name = "chronic-duration"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+authors = ["Bindles"]
+description = "Human duration parsing and formatting shaped like the chronic_duration gem."
+repository = "https://github.com/Bindles/chronic-duration"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/chronic-duration"
+readme = "README.md"
+keywords = ["rustports", "rust", "rails"]
+categories = ["development-tools"]
+
+[dependencies]
+thiserror = { version = "2" }
